@@ -4,14 +4,18 @@
 //
 //  Created by farhanmzr on 27/03/26.
 //
-
 import SwiftUI
+import Combine
 
 @main
-struct NotesAppApp: App {
+struct NotesTask2App: App {
+    
+    @StateObject private var container = AppContainer()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeView()
+                .environmentObject(container)
         }
     }
 }
